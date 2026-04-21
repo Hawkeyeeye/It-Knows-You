@@ -17,3 +17,16 @@ Thumbs.db
 
 # Logs
 *.log
+# Build files
+Build/
+
+# IDE
+.idea/
+.vscode/
+
+# Crash files
+*.crash
+
+# Temporary files
+*.tmp
+*.bak
